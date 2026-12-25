@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d18"><title>Our Little Memories</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"><span class="glow a"></span><span class="glow b"></span></div>
+<header class="topbar"><a class="brand" href="#top"><span>✦</span> our little memories</a><small>A PLACE FOR THE MOMENTS WE KEEP</small></header>
+<main id="top">
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">A PRIVATE COLLECTION OF LITTLE FOREVERS</p>
+ <h1>Every moment<br>has a place <em>here.</em></h1>
+ <p class="hero-text">A photograph, a date, a little story.<br>All the pieces of our journey, kept in one beautiful place.</p>
+ <a class="hero-link" href="#album">WANDER THROUGH OUR MEMORIES <b>↓</b></a></div>
+ <div class="hero-art" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div>
+ <div class="frame back">♡</div><div class="frame front"><div class="picture"><i>✦</i><i>✧</i><div class="moon"></div></div><p>the little things<br>become everything</p></div><span class="float f1">♡</span><span class="float f2">✧</span></div>
+</section>
+<section class="album" id="album">
+ <div class="heading"><div><p class="eyebrow">THE MEMORY BOOK</p><h2>Our <em>chapters.</em></h2><p class="sub">Every memory deserves its own little page.</p></div><button class="add" id="open-form">＋ Add a memory</button></div>
+ <div class="toolbar"><label class="search">⌕ <input id="search" type="search" placeholder="Find a memory..."></label><span id="count">0 memories saved</span></div>
+ <div class="grid" id="grid"></div>
+ <div class="empty" id="empty"><div>♡</div><h3>Your story starts here.</h3><p>Add your first memory and give it a place in this little album.</p><button id="empty-add">＋ Add the first memory</button></div>
+ <p class="privacy">✧ Your memories stay in this browser on this device.</p>
+</section>
+<section class="closing"><div>✦</div><p>Some moments pass.<br><em>The ones that matter stay.</em></p><small>MADE TO KEEP THE LITTLE FOREVERS</small></section>
+</main><footer>OUR LITTLE MEMORIES <span>♡</span></footer>
+
+<dialog id="editor">
+<form id="memory-form" class="form">
+ <div class="dialog-head"><div><p class="eyebrow">A NEW PAGE IN OUR STORY</p><h2 id="form-heading">Save a <em>memory.</em></h2></div><button type="button" class="close" id="close-editor">×</button></div>
+ <label class="upload" id="upload" for="photo"><input id="photo" type="file" accept="image/*"><img id="preview" alt="Selected memory">
+ <span class="plus">＋</span><b>Choose a photograph</b><small>Tap to add a picture from your device</small></label>
+ <div class="fields">
+  <label>Memory title<input id="title" maxlength="70" required placeholder="e.g. Our first little adventure"></label>
+  <label>Date<input id="date" type="date" required></label>
+  <label class="wide">A little story <small>(optional)</small><textarea id="note" rows="3" maxlength="500" placeholder="What made this moment special?"></textarea></label>
+ </div>
+ <p class="error" id="error" role="alert"></p><div class="actions"><button type="button" class="cancel" id="cancel">Cancel</button><button class="save" id="save" type="submit">Save memory ♡</button></div>
+</form></dialog>
+
+<dialog id="viewer" class="viewer"><button class="close view-close" id="close-view">×</button><img id="view-photo" alt="Memory photograph"><div class="view-copy"><p id="view-date"></p><h2 id="view-title"></h2><p id="view-note"></p><div class="actions"><button class="edit" id="edit">Edit memory</button><button class="delete" id="delete">Delete</button></div></div></dialog>
+<script src="script.js"></script>
+</body></html>
